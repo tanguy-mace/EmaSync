@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas_light">#F4F0EB</color>
+    <color name="canvas_dark">#0E1027</color>
+    <color name="navy">#1A1D46</color>
+    <color name="rose">#D5B0B0</color>
+</resources>
